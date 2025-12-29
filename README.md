@@ -1,10 +1,38 @@
-> Edited for use in IDX on 07/09/12
+# Lizard Note
 
-# Welcome to your Expo app 👋
+Lizard Note is a simple yet effective note-saving application designed for quick and easy text capture.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Core Functionality
+
+Lizard Note is a simple yet effective note-saving application designed for quick and easy text capture.
+
+## User Interface
+
+*   **Modern Gradient Design:** The UI will feature a visually appealing blue-green gradient, offering a modern and fresh look.
+*   **Intuitive Layout:** While embracing a modern aesthetic, the layout will remain clean and simple, ensuring a user-friendly and intuitive experience.
+
+## Key Features
+
+### a. Note Management
+
+*   **CRUD Operations:** Lizard Note supports the following fundamental operations for managing notes:
+    *   **Create:** Easily create new notes.
+    *   **Read:** View and read existing notes.
+    *   **Update:** Edit and update saved notes.
+    *   **Delete:** Remove unwanted notes.
+
+### b. Data Storage
+
+*   **Local Storage:** All notes are securely saved on the user's device using local storage, ensuring data privacy and offline access.
+
+### c. Sharing and Clipboard
+
+*   **Clipboard:** Any note can be copied to the clipboard with a single tap.
+*   **Sharing:** Share your notes with other applications on your device, such as messaging apps, email clients, and social media.
 
 ## Get started
+
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 #### Android
 
@@ -27,16 +55,6 @@ You'll also find options to open the app's developer menu, reload the app, and m
 Web previews will be started and managred automatically. Use the toolbar to manually refresh.
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
 ## Learn more
 
